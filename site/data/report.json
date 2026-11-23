@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-16T20:04:40.687Z",
- "today": "2026-11-16",
+ "generatedAt": "2026-11-23T21:56:48.169Z",
+ "today": "2026-11-23",
  "horizonDays": 75,
  "flags": {
   "only": null,
@@ -11,27 +11,27 @@
   "banrep": {
    "name": "Banco de la República (Museo del Oro, Botero, MAMU, Biblioteca Luis Ángel Arango)",
    "status": "ok",
-   "raw": 116,
-   "valid": 116,
+   "raw": 89,
+   "valid": 89,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 2255,
-   "logs": 5,
-   "kept": 77,
-   "dropped": 39
+   "durationMs": 1408,
+   "logs": 3,
+   "kept": 62,
+   "dropped": 27
   },
   "museonacional": {
    "name": "Museo Nacional de Colombia",
    "status": "ok",
-   "raw": 16,
-   "valid": 16,
+   "raw": 7,
+   "valid": 7,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 709,
+   "durationMs": 791,
    "logs": 2,
-   "kept": 16
+   "kept": 7
   },
   "mambo": {
    "name": "MAMBO — Museo de Arte Moderno de Bogotá",
@@ -41,46 +41,45 @@
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 20622,
+   "durationMs": 15329,
    "logs": 2,
    "kept": 4
   },
   "jardinbotanico": {
    "name": "Jardín Botánico de Bogotá",
-   "status": "empty",
-   "raw": 0,
-   "valid": 0,
+   "status": "ok",
+   "raw": 1,
+   "valid": 1,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 257,
+   "durationMs": 609,
    "logs": 1,
-   "carriedOver": 1
+   "kept": 1
   },
   "teatrocolon": {
    "name": "Teatro Colón / Centro Nacional de las Artes Delia Zapata Olivella",
    "status": "ok",
-   "raw": 40,
-   "valid": 40,
+   "raw": 41,
+   "valid": 41,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 5768,
+   "durationMs": 6230,
    "logs": 1,
-   "kept": 40
+   "kept": 41
   },
   "teatromayor": {
    "name": "Teatro Mayor Julio Mario Santo Domingo",
    "status": "ok",
-   "raw": 22,
-   "valid": 22,
+   "raw": 19,
+   "valid": 19,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 15139,
+   "durationMs": 10705,
    "logs": 3,
-   "kept": 17,
-   "dropped": 4
+   "kept": 18
   },
   "idartes": {
    "name": "Idartes (Planetario, Teatro Jorge Eliécer Gaitán, Cinemateca, galerías)",
@@ -90,194 +89,103 @@
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 4323,
+   "durationMs": 4613,
    "logs": 0,
-   "kept": 19,
-   "dropped": 4
+   "kept": 20,
+   "dropped": 3
   },
   "biblored": {
    "name": "BibloRed — Bibliotecas Públicas de Bogotá",
    "status": "ok",
-   "raw": 127,
-   "valid": 127,
+   "raw": 143,
+   "valid": 143,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 22187,
+   "durationMs": 38775,
    "logs": 0,
-   "dropped": 4,
-   "kept": 123
+   "kept": 125,
+   "dropped": 18
   },
   "idrd": {
    "name": "IDRD — Persona Mayor",
    "status": "ok",
-   "raw": 15,
-   "valid": 15,
+   "raw": 14,
+   "valid": 14,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 2155,
+   "durationMs": 1411,
    "logs": 0,
-   "kept": 15
+   "kept": 14
   },
   "compensar": {
    "name": "Compensar",
    "status": "ok",
-   "raw": 117,
-   "valid": 117,
+   "raw": 108,
+   "valid": 108,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 27654,
+   "durationMs": 8959,
    "logs": 0,
-   "kept": 94,
-   "dropped": 23
+   "dropped": 23,
+   "kept": 85
   },
   "colsubsidio": {
    "name": "Colsubsidio (Teatro Colsubsidio)",
    "status": "ok",
-   "raw": 3,
-   "valid": 3,
+   "raw": 2,
+   "valid": 2,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 2719,
+   "durationMs": 2142,
    "logs": 0,
-   "kept": 3
+   "kept": 2
   },
   "cafam": {
    "name": "Cafam (Teatro Cafam)",
    "status": "ok",
-   "raw": 11,
-   "valid": 11,
+   "raw": 10,
+   "valid": 10,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 1068,
+   "durationMs": 2412,
    "logs": 0,
-   "kept": 10
+   "kept": 9
   },
   "lugares": {
    "name": "config/places.yml",
    "status": "ok",
    "places": 14,
-   "recurringEvents": 12,
+   "recurringEvents": 13,
    "errors": []
   }
  },
  "classifier": "keywords",
  "classification": {
-  "total": 492,
+  "total": 459,
   "cacheHits": 0,
   "ai": 0,
-  "keywords": 492,
+  "keywords": 459,
   "aiEnabled": false,
   "ollama": null
  },
  "totals": {
-  "scrapedValid": 494,
+  "scrapedValid": 461,
   "outOfHorizon": 0,
   "duplicates": 2,
-  "classified": 492,
-  "kept": 418,
-  "dropped": 74,
-  "carriedOver": 1,
-  "recurring": 12,
-  "events": 431,
+  "classified": 459,
+  "kept": 388,
+  "dropped": 71,
+  "carriedOver": 0,
+  "recurring": 13,
+  "events": 401,
   "places": 14
  },
  "dropped": [
-  {
-   "source": "banrep",
-   "title": "Club de conversación en idiomas",
-   "start": "2026-11-16T14:00",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Club de conversación en idiomas",
-   "start": "2026-11-17T15:00",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Biodiversidad, alimentación y cocina patrimonial: elementos diferenciadores de Colombia en el planeta",
-   "start": "2026-11-18T08:30",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Mujeres y feminismos en Colombia",
-   "start": "2026-11-18T16:30",
-   "reason": "Evento académico no relacionado con artes",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Club de conversación en idiomas",
-   "start": "2026-11-18T15:00",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Biodiversidad, alimentación y cocina patrimonial: elementos diferenciadores de Colombia en el planeta",
-   "start": "2026-11-19T08:30",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Mujeres y feminismos en Colombia",
-   "start": "2026-11-19T16:30",
-   "reason": "Evento académico no relacionado con artes",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Club de conversación en idiomas",
-   "start": "2026-11-19T14:00",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Mujeres y feminismos en Colombia",
-   "start": "2026-11-20T16:30",
-   "reason": "Evento académico no relacionado con artes",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Club de conversación en idiomas",
-   "start": "2026-11-20T14:00",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Entra con confianza en la era de la IA",
-   "start": "2026-11-21T11:00",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Club de conversación en idiomas",
-   "start": "2026-11-21T09:00",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Taller ¿Y por qué? Fluidos asquerosos - Parte 2",
-   "start": "2026-11-21T15:00",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
   {
    "source": "banrep",
    "title": "Club de conversación en idiomas",
@@ -322,13 +230,6 @@
   },
   {
    "source": "banrep",
-   "title": "Entra con confianza en la era de la IA",
-   "start": "2026-11-28T11:00",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
    "title": "Club de conversación en idiomas",
    "start": "2026-11-28T09:00",
    "reason": "Tema fuera de sus intereses",
@@ -339,6 +240,13 @@
    "title": "Cantar y contar en la primera infancia",
    "start": "2026-11-28T15:00",
    "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "banrep",
+   "title": "Entra con confianza en la era de la IA",
+   "start": "2026-11-28T11:00",
+   "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
   {
@@ -364,13 +272,6 @@
   },
   {
    "source": "banrep",
-   "title": "Vacaciones Astronómicas",
-   "start": "2026-12-05T15:00",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
    "title": "Celebramos el tejido",
    "start": "2026-12-05T11:30",
    "reason": "Dirigido a niños",
@@ -386,6 +287,13 @@
   {
    "source": "banrep",
    "title": "La Fitzcarralda",
+   "start": "2026-12-05T15:00",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "banrep",
+   "title": "Vacaciones Astronómicas",
    "start": "2026-12-05T15:00",
    "reason": "Dirigido a niños",
    "by": "keywords"
@@ -461,37 +369,9 @@
    "by": "keywords"
   },
   {
-   "source": "teatromayor",
-   "title": "Navidad Filarmónica - Orquesta Filarmónica de Bogotá, Coro Filarmónico Juvenil y Coro Filarmónico Infantil",
-   "start": "2026-12-16T20:00",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "teatromayor",
-   "title": "Navidad Filarmónica - Orquesta Filarmónica de Bogotá, Coro Filarmónico Juvenil y Coro Filarmónico Infantil",
-   "start": "2026-12-18T20:00",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "teatromayor",
-   "title": "Navidad Filarmónica - Orquesta Filarmónica de Bogotá, Coro Filarmónico Juvenil y Coro Filarmónico Infantil",
-   "start": "2026-12-19T17:00",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "teatromayor",
-   "title": "Navidad Filarmónica - Orquesta Filarmónica de Bogotá, Coro Filarmónico Juvenil y Coro Filarmónico Infantil",
-   "start": "2026-12-20T11:00",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "idartes",
-   "title": "Temporada de podcast en vivo presenta: Entonados Podcast",
-   "start": "2026-11-20T19:00",
+   "source": "banrep",
+   "title": "Explora nuevos mundos con tecnologías de realidad virtual",
+   "start": "2027-02-06T14:00",
    "reason": "Solo virtual",
    "by": "keywords"
   },
@@ -518,13 +398,6 @@
   },
   {
    "source": "biblored",
-   "title": "Laboratorio de cocina: Hongos",
-   "start": "2026-11-17",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
    "title": "Bebés en La Gabo (0 a 17 meses)",
    "start": "2026-11-27",
    "reason": "Dirigido a niños",
@@ -539,29 +412,113 @@
   },
   {
    "source": "biblored",
+   "title": "Bebés exploradores: inventar mundos para imaginar otras infancias",
+   "start": "2026-11-28",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "¿Otros mundos son posibles?- Club de filosofía infantil.",
+   "start": "2026-11-28",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Biblovacaciones: historias a contraluz: del taller al escenario",
+   "start": "2026-12-01",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Biblovacaciones: Concierto navideño",
+   "start": "2026-12-09",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Microcosmos, pequeños habitantes de grandes mundos - BibloVacaciones",
+   "start": "2026-12-09",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones: La salsa en Bogotá",
+   "start": "2026-12-09",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "¡Biblovacaciones, vamos a cazar un libro!",
+   "start": "2026-12-09",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones - Tarde de juegos literarios",
+   "start": "2026-12-09",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones: cúcara mácara títeres: II - Títeres en escena",
+   "start": "2026-12-09",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "¿El tiempo siempre avanza en línea recta?",
+   "start": "2026-12-09",
+   "reason": "Solo virtual",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones - Cuentos al compás del cuerpo",
+   "start": "2026-12-10",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Biblovacaciones El pequeño escenario",
+   "start": "2026-12-10",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "La Vuelta en las BibloVacaciones, hoy libros cartoneros",
+   "start": "2026-12-10",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones: rumbo al futuro",
+   "start": "2026-12-10",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones - Tarde de juegos literarios",
+   "start": "2026-12-10",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
    "title": "Biblovacaciones: ¡Echando lápiz! Dibujo sin reglas",
    "start": "2026-12-16",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "compensar",
-   "title": "Curso de lencería country (Compensar Fundación Niño Jesús)",
-   "start": "2026-11-21",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "compensar",
-   "title": "Curso de cocina repostería (Compensar Suba Sede Integral)",
-   "start": "2026-11-21",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "compensar",
-   "title": "Curso técnicas de sanación en el agua (Compensar Carrera 60)",
-   "start": "2026-11-21",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
@@ -582,6 +539,13 @@
   {
    "source": "compensar",
    "title": "Curso de tejido en crochet (Compensar Centro Mayor)",
+   "start": "2026-11-23",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "compensar",
+   "title": "Curso técnicas de sanación en el agua (Compensar Carrera 60)",
    "start": "2026-11-23",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
@@ -623,6 +587,13 @@
   },
   {
    "source": "compensar",
+   "title": "Curso de cocina repostería (Compensar Suba Sede Integral)",
+   "start": "2026-11-24",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "compensar",
    "title": "Curso de tejido en crochet (Compensar Suba Sede Integral)",
    "start": "2026-11-24",
    "reason": "Tema fuera de sus intereses",
@@ -658,16 +629,16 @@
   },
   {
    "source": "compensar",
-   "title": "Curso técnicas de sanación en el agua (Compensar Suba Sede Integral)",
+   "title": "Curso técnicas de sanación en el agua (Compensar Centro Mayor)",
    "start": "2026-11-25",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
   {
    "source": "compensar",
-   "title": "Curso técnicas de sanación en el agua (Compensar Centro Mayor)",
-   "start": "2026-11-25",
-   "reason": "Tema fuera de sus intereses",
+   "title": "Curso de natación acuactividad (Compensar Carrera 60)",
+   "start": "2026-11-26",
+   "reason": "Actividad deportiva",
    "by": "keywords"
   },
   {
@@ -679,7 +650,7 @@
   },
   {
    "source": "compensar",
-   "title": "Curso de cocina repostería (Compensar Carrera 60)",
+   "title": "Curso de lencería country (Compensar Fundación Niño Jesús)",
    "start": "2026-11-26",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
@@ -688,6 +659,13 @@
    "source": "compensar",
    "title": "Curso de tejido en crochet (Compensar Fundación Niño Jesús)",
    "start": "2026-11-26",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "compensar",
+   "title": "Curso técnicas de sanación en el agua (Compensar Suba Sede Integral)",
+   "start": "2026-11-27",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
@@ -706,5 +684,5 @@
    "by": "keywords"
   }
  ],
- "durationMs": 47438
+ "durationMs": 51168
 }
