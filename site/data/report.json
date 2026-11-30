@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-23T21:56:48.169Z",
- "today": "2026-11-23",
+ "generatedAt": "2026-11-30T23:12:02.626Z",
+ "today": "2026-11-30",
  "horizonDays": 75,
  "flags": {
   "only": null,
@@ -11,27 +11,27 @@
   "banrep": {
    "name": "Banco de la República (Museo del Oro, Botero, MAMU, Biblioteca Luis Ángel Arango)",
    "status": "ok",
-   "raw": 89,
-   "valid": 89,
+   "raw": 60,
+   "valid": 60,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 1408,
-   "logs": 3,
-   "kept": 62,
-   "dropped": 27
+   "durationMs": 1236,
+   "logs": 1,
+   "kept": 41,
+   "dropped": 19
   },
   "museonacional": {
    "name": "Museo Nacional de Colombia",
    "status": "ok",
-   "raw": 7,
-   "valid": 7,
+   "raw": 16,
+   "valid": 16,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 791,
+   "durationMs": 902,
    "logs": 2,
-   "kept": 7
+   "kept": 16
   },
   "mambo": {
    "name": "MAMBO — Museo de Arte Moderno de Bogotá",
@@ -41,7 +41,7 @@
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 15329,
+   "durationMs": 19242,
    "logs": 2,
    "kept": 4
   },
@@ -53,21 +53,21 @@
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 609,
+   "durationMs": 603,
    "logs": 1,
    "kept": 1
   },
   "teatrocolon": {
    "name": "Teatro Colón / Centro Nacional de las Artes Delia Zapata Olivella",
    "status": "ok",
-   "raw": 41,
-   "valid": 41,
+   "raw": 36,
+   "valid": 36,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 6230,
+   "durationMs": 7009,
    "logs": 1,
-   "kept": 41
+   "kept": 36
   },
   "teatromayor": {
    "name": "Teatro Mayor Julio Mario Santo Domingo",
@@ -77,9 +77,10 @@
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 10705,
+   "durationMs": 13162,
    "logs": 3,
-   "kept": 18
+   "kept": 17,
+   "dropped": 1
   },
   "idartes": {
    "name": "Idartes (Planetario, Teatro Jorge Eliécer Gaitán, Cinemateca, galerías)",
@@ -89,23 +90,23 @@
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 4613,
+   "durationMs": 3867,
    "logs": 0,
-   "kept": 20,
-   "dropped": 3
+   "kept": 21,
+   "dropped": 2
   },
   "biblored": {
    "name": "BibloRed — Bibliotecas Públicas de Bogotá",
    "status": "ok",
-   "raw": 143,
-   "valid": 143,
+   "raw": 206,
+   "valid": 206,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 38775,
+   "durationMs": 39675,
    "logs": 0,
-   "kept": 125,
-   "dropped": 18
+   "dropped": 64,
+   "kept": 142
   },
   "idrd": {
    "name": "IDRD — Persona Mayor",
@@ -115,22 +116,22 @@
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 1411,
+   "durationMs": 669,
    "logs": 0,
    "kept": 14
   },
   "compensar": {
    "name": "Compensar",
    "status": "ok",
-   "raw": 108,
-   "valid": 108,
+   "raw": 89,
+   "valid": 89,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 8959,
+   "durationMs": 5108,
    "logs": 0,
-   "dropped": 23,
-   "kept": 85
+   "kept": 67,
+   "dropped": 22
   },
   "colsubsidio": {
    "name": "Colsubsidio (Teatro Colsubsidio)",
@@ -140,115 +141,52 @@
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 2142,
+   "durationMs": 1974,
    "logs": 0,
    "kept": 2
   },
   "cafam": {
    "name": "Cafam (Teatro Cafam)",
    "status": "ok",
-   "raw": 10,
-   "valid": 10,
+   "raw": 9,
+   "valid": 9,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 2412,
+   "durationMs": 3685,
    "logs": 0,
-   "kept": 9
+   "kept": 8
   },
   "lugares": {
    "name": "config/places.yml",
    "status": "ok",
    "places": 14,
-   "recurringEvents": 13,
+   "recurringEvents": 12,
    "errors": []
   }
  },
  "classifier": "keywords",
  "classification": {
-  "total": 459,
+  "total": 477,
   "cacheHits": 0,
   "ai": 0,
-  "keywords": 459,
+  "keywords": 477,
   "aiEnabled": false,
   "ollama": null
  },
  "totals": {
-  "scrapedValid": 461,
+  "scrapedValid": 479,
   "outOfHorizon": 0,
   "duplicates": 2,
-  "classified": 459,
-  "kept": 388,
-  "dropped": 71,
+  "classified": 477,
+  "kept": 369,
+  "dropped": 108,
   "carriedOver": 0,
-  "recurring": 13,
-  "events": 401,
+  "recurring": 12,
+  "events": 381,
   "places": 14
  },
  "dropped": [
-  {
-   "source": "banrep",
-   "title": "Club de conversación en idiomas",
-   "start": "2026-11-23T14:00",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Club de conversación en idiomas",
-   "start": "2026-11-24T15:00",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "ABC de la Biblioteca Virtual",
-   "start": "2026-11-25T10:00",
-   "reason": "Solo virtual",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Club de conversación en idiomas",
-   "start": "2026-11-25T15:00",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Club de conversación en idiomas",
-   "start": "2026-11-26T14:00",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Club de conversación en idiomas",
-   "start": "2026-11-27T14:00",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Club de conversación en idiomas",
-   "start": "2026-11-28T09:00",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Cantar y contar en la primera infancia",
-   "start": "2026-11-28T15:00",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Entra con confianza en la era de la IA",
-   "start": "2026-11-28T11:00",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
   {
    "source": "banrep",
    "title": "Club de conversación en idiomas",
@@ -272,20 +210,6 @@
   },
   {
    "source": "banrep",
-   "title": "Celebramos el tejido",
-   "start": "2026-12-05T11:30",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Cuaderno de bocetos: dibujar para mirar",
-   "start": "2026-12-05T11:00",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
    "title": "La Fitzcarralda",
    "start": "2026-12-05T15:00",
    "reason": "Dirigido a niños",
@@ -295,6 +219,20 @@
    "source": "banrep",
    "title": "Vacaciones Astronómicas",
    "start": "2026-12-05T15:00",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "banrep",
+   "title": "Celebramos el tejido",
+   "start": "2026-12-05T11:30",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "banrep",
+   "title": "Cuaderno de bocetos: dibujar para mirar",
+   "start": "2026-12-05T11:00",
    "reason": "Dirigido a niños",
    "by": "keywords"
   },
@@ -376,10 +314,17 @@
    "by": "keywords"
   },
   {
-   "source": "idartes",
-   "title": "Temporada de podcast en vivo presenta: La noche oscura del alma",
-   "start": "2026-11-27T19:00",
+   "source": "banrep",
+   "title": "Explora nuevos mundos con tecnologías de realidad virtual",
+   "start": "2027-02-13T14:00",
    "reason": "Solo virtual",
+   "by": "keywords"
+  },
+  {
+   "source": "teatromayor",
+   "title": "Obra ganadora de la Beca de Creación Multidisciplinar para la Primera Infancia 2026",
+   "start": "2027-02-13T11:00",
+   "reason": "Dirigido a niños",
    "by": "keywords"
   },
   {
@@ -398,49 +343,203 @@
   },
   {
    "source": "biblored",
-   "title": "Bebés en La Gabo (0 a 17 meses)",
-   "start": "2026-11-27",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "Bebés en La Gabo (18 meses a 5 años)",
-   "start": "2026-11-27",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "Bebés exploradores: inventar mundos para imaginar otras infancias",
-   "start": "2026-11-28",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "¿Otros mundos son posibles?- Club de filosofía infantil.",
-   "start": "2026-11-28",
-   "reason": "Dirigido a niños",
+   "title": "Laboratorio de cocina: buñuelos",
+   "start": "2026-12-01T14:30",
+   "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
   {
    "source": "biblored",
    "title": "Biblovacaciones: historias a contraluz: del taller al escenario",
-   "start": "2026-12-01",
+   "start": "2026-12-01T15:00",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Pájaro de los mil cantos",
+   "start": "2026-12-02T10:00",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Biblovacaciones: laboratorio de títeres",
+   "start": "2026-12-02T11:00",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones: lenguaje de la salsa: palabras, ritmos y memoria",
+   "start": "2026-12-02T14:00",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "¿Y si intentamos dibujar manga? (Día del otaku) - BibloVacaciones",
+   "start": "2026-12-02T14:00",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Biblovacaciones, llegó el movimiento a la calurosa Navidad",
+   "start": "2026-12-02T15:00",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Biblovacaciones: cúcara mácara títere - I ¿Cómo vienen los títeres al mundo?",
+   "start": "2026-12-02T15:00",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Biblovacaciones: En-barco Familiar, ¡al compás de tu bebé! (0 a 17 meses)",
+   "start": "2026-12-03",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones, laboratorio de sonidos en extinción",
+   "start": "2026-12-03",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Biblovacaciones: En-barco Familiar, ¡al compás de tu bebé! (18 meses a 5 años)",
+   "start": "2026-12-03",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Carnaval en escena: arrullos desde el canto de los pájaros (Leo con mi bebé 0 a 2 años de edad)",
+   "start": "2026-12-03T10:00",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Pequeños exploradores del sonido",
+   "start": "2026-12-03T10:00",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Carnaval en escena: arrullo desde el canto de los pájaros (bebés de 2 a niños y niñas de 5 años de edad)",
+   "start": "2026-12-03T11:30",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Biblovacaciones: modernismo latinoamericano",
+   "start": "2026-12-03T14:00",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Sinfonías del mañana: viajeros del ritmo y el tiempo - BibloVacaciones",
+   "start": "2026-12-04",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Cuerpos en movimiento (Bebés de 18 meses a 5 años)",
+   "start": "2026-12-04",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Biblovacaciones Microcosmos",
+   "start": "2026-12-04",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Mi cuerpo siente: Yoga con niños y niñas",
+   "start": "2026-12-04",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Bebés exploradores: los sonidos que nos llevan a otros momentos",
+   "start": "2026-12-05",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Biblovacaciones: pequeños personajes, grandes historias",
+   "start": "2026-12-05",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "\"cronofotografías y distopias\" - Biblovacaciones",
+   "start": "2026-12-05",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones: el microcosmos",
+   "start": "2026-12-05",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones: collage en movimiento",
+   "start": "2026-12-05",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Laboratorio de artes vivas con primera infancia: ¡Sonidos que nos conectan!",
+   "start": "2026-12-05",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones: cúcara mácara títere - I ¿Cómo vienen los títeres al mundo?",
+   "start": "2026-12-05",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Biblovacaciones: rumbo al futuro",
+   "start": "2026-12-05",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Biblovacaciones - Tarde de juegos literarios",
+   "start": "2026-12-08",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
   {
    "source": "biblored",
    "title": "Biblovacaciones: Concierto navideño",
-   "start": "2026-12-09",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "Microcosmos, pequeños habitantes de grandes mundos - BibloVacaciones",
    "start": "2026-12-09",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
@@ -454,7 +553,28 @@
   },
   {
    "source": "biblored",
+   "title": "Microcosmos, pequeños habitantes de grandes mundos - BibloVacaciones",
+   "start": "2026-12-09",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones: ¡Dale forma a tus ideas con la creación de fanzine!",
+   "start": "2026-12-09",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
    "title": "¡Biblovacaciones, vamos a cazar un libro!",
+   "start": "2026-12-09",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones - ¡A fuego lento: historias que se cocinan en colectivo!",
    "start": "2026-12-09",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
@@ -482,6 +602,20 @@
   },
   {
    "source": "biblored",
+   "title": "BibloVacaciones: cuentos de navidad",
+   "start": "2026-12-10",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones - Pequeños mundos vivos: Fabricación de un zoótropo",
+   "start": "2026-12-10",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
    "title": "BibloVacaciones - Cuentos al compás del cuerpo",
    "start": "2026-12-10",
    "reason": "Tema fuera de sus intereses",
@@ -503,7 +637,14 @@
   },
   {
    "source": "biblored",
-   "title": "BibloVacaciones: rumbo al futuro",
+   "title": "BibloVacaciones: ¡Un libro que cobra vida! Creación de libros pop-up",
+   "start": "2026-12-10",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones: cúcara mácara títeres: II - Títeres en escena",
    "start": "2026-12-10",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
@@ -517,6 +658,132 @@
   },
   {
    "source": "biblored",
+   "title": "BibloVacaciones: rumbo al futuro",
+   "start": "2026-12-10",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Un asiento para todos: El viaje de Rosa y nuestras voces - BibloVacaciones",
+   "start": "2026-12-11",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Miradas curiosas (Bebés de 0 a 17 meses)",
+   "start": "2026-12-11",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones - Cuentos al compás del cuerpo",
+   "start": "2026-12-11",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones La mancha en movimiento",
+   "start": "2026-12-11",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Dale La Vuelta a las biblovacaciones con: la olla de las historias.",
+   "start": "2026-12-11",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Un mundo por descubrir (Bebés de 18 meses a 5 años)",
+   "start": "2026-12-11",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones: ¡Pequeños libros, grandes historias! Creación de libros en cartoné",
+   "start": "2026-12-11",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones: Pequeños viajeros del mañana",
+   "start": "2026-12-11",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones - Tarde de juegos literarios",
+   "start": "2026-12-11",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Mi cuerpo siente: Yoga con niños y niñas",
+   "start": "2026-12-11",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Bebés exploradores: las huellas del tiempo en nuestras manos",
+   "start": "2026-12-12",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones: Álbum de familia",
+   "start": "2026-12-12",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones - Cuentos al compás del cuerpo",
+   "start": "2026-12-12",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones: ¡Picnic literario con bebés!",
+   "start": "2026-12-12",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones: ¡Quita pesares, un personaje de ensueño!",
+   "start": "2026-12-12",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones - Tarde de juegos literarios",
+   "start": "2026-12-12",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones: cúcara mácara títeres: II - Títeres en escena",
+   "start": "2026-12-12",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
    "title": "Biblovacaciones: ¡Echando lápiz! Dibujo sin reglas",
    "start": "2026-12-16",
    "reason": "Tema fuera de sus intereses",
@@ -524,165 +791,158 @@
   },
   {
    "source": "compensar",
-   "title": "Curso de tejido en dos agujas (Compensar Centro Mayor)",
-   "start": "2026-11-23",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "compensar",
-   "title": "Curso de cocina repostería (Compensar Centro Mayor)",
-   "start": "2026-11-23",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "compensar",
-   "title": "Curso de tejido en crochet (Compensar Centro Mayor)",
-   "start": "2026-11-23",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "compensar",
-   "title": "Curso técnicas de sanación en el agua (Compensar Carrera 60)",
-   "start": "2026-11-23",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "compensar",
-   "title": "Curso de natación acuactividad (Compensar CUR - Centro Urbano de Recreación)",
-   "start": "2026-11-24",
-   "reason": "Actividad deportiva",
-   "by": "keywords"
-  },
-  {
-   "source": "compensar",
-   "title": "Curso de natación acuactividad (Compensar Centro Mayor)",
-   "start": "2026-11-24",
-   "reason": "Actividad deportiva",
-   "by": "keywords"
-  },
-  {
-   "source": "compensar",
-   "title": "Curso de natación acuactividad (Compensar Suba Sede Integral)",
-   "start": "2026-11-24",
-   "reason": "Actividad deportiva",
-   "by": "keywords"
-  },
-  {
-   "source": "compensar",
-   "title": "Curso de tejido en dos agujas (Compensar Suba Sede Integral)",
-   "start": "2026-11-24",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "compensar",
-   "title": "Curso de Word (Compensar Suba Sede Integral)",
-   "start": "2026-11-24",
+   "title": "Curso de lencería country (Compensar Fundación Niño Jesús)",
+   "start": "2027-01-09",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
   {
    "source": "compensar",
    "title": "Curso de cocina repostería (Compensar Suba Sede Integral)",
-   "start": "2026-11-24",
+   "start": "2027-01-09",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "compensar",
+   "title": "Curso técnicas de sanación en el agua (Compensar Carrera 60)",
+   "start": "2027-01-09",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "compensar",
+   "title": "Curso de cocina repostería (Compensar Calle 94)",
+   "start": "2027-01-10",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "compensar",
+   "title": "Curso de tejido en dos agujas (Compensar Centro Mayor)",
+   "start": "2027-01-11",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "compensar",
+   "title": "Curso de tejido en crochet (Compensar Centro Mayor)",
+   "start": "2027-01-11",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "compensar",
+   "title": "Curso de natación acuactividad (Compensar Centro Mayor)",
+   "start": "2027-01-12",
+   "reason": "Actividad deportiva",
+   "by": "keywords"
+  },
+  {
+   "source": "compensar",
+   "title": "Curso de natación acuactividad (Compensar Suba Sede Integral)",
+   "start": "2027-01-12",
+   "reason": "Actividad deportiva",
+   "by": "keywords"
+  },
+  {
+   "source": "compensar",
+   "title": "Curso de tejido en dos agujas (Compensar Suba Sede Integral)",
+   "start": "2027-01-12",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "compensar",
+   "title": "Curso de Word (Compensar Suba Sede Integral)",
+   "start": "2027-01-12",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "compensar",
+   "title": "Curso de cocina repostería (Compensar Centro Mayor)",
+   "start": "2027-01-12",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
   {
    "source": "compensar",
    "title": "Curso de tejido en crochet (Compensar Suba Sede Integral)",
-   "start": "2026-11-24",
+   "start": "2027-01-12",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
   {
    "source": "compensar",
    "title": "Curso de tejido en dos agujas (Compensar Calle 94)",
-   "start": "2026-11-25",
+   "start": "2027-01-13",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
   {
    "source": "compensar",
    "title": "Curso de Word (Compensar Calle 94)",
-   "start": "2026-11-25",
+   "start": "2027-01-13",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
   {
    "source": "compensar",
    "title": "Curso de cocina repostería (Compensar CEF)",
-   "start": "2026-11-25",
+   "start": "2027-01-13",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
   {
    "source": "compensar",
    "title": "Curso de tejido en crochet (Compensar Calle 94)",
-   "start": "2026-11-25",
+   "start": "2027-01-13",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
   {
    "source": "compensar",
    "title": "Curso técnicas de sanación en el agua (Compensar Centro Mayor)",
-   "start": "2026-11-25",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "compensar",
-   "title": "Curso de natación acuactividad (Compensar Carrera 60)",
-   "start": "2026-11-26",
-   "reason": "Actividad deportiva",
-   "by": "keywords"
-  },
-  {
-   "source": "compensar",
-   "title": "Curso de tejido en dos agujas (Compensar Fundación Niño Jesús)",
-   "start": "2026-11-26",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "compensar",
-   "title": "Curso de lencería country (Compensar Fundación Niño Jesús)",
-   "start": "2026-11-26",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "compensar",
-   "title": "Curso de tejido en crochet (Compensar Fundación Niño Jesús)",
-   "start": "2026-11-26",
+   "start": "2027-01-13",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
   {
    "source": "compensar",
    "title": "Curso técnicas de sanación en el agua (Compensar Suba Sede Integral)",
-   "start": "2026-11-27",
+   "start": "2027-01-13",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
   {
    "source": "compensar",
-   "title": "Curso técnicas de sanación en el agua (Compensar CUR - Centro Urbano de Recreación)",
-   "start": "2026-11-27",
+   "title": "Curso de tejido en dos agujas (Compensar Fundación Niño Jesús)",
+   "start": "2027-01-14",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
   {
    "source": "compensar",
-   "title": "Curso de natación acuactividad (Compensar Calle 94)",
-   "start": "2026-11-28",
-   "reason": "Actividad deportiva",
+   "title": "Curso de cocina repostería (Compensar Carrera 60)",
+   "start": "2027-01-14",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "compensar",
+   "title": "Curso de tejido en crochet (Compensar Fundación Niño Jesús)",
+   "start": "2027-01-14",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "compensar",
+   "title": "Curso de lencería country (Compensar Centro Mayor)",
+   "start": "2027-01-15",
+   "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   }
  ],
- "durationMs": 51168
+ "durationMs": 52044
 }
