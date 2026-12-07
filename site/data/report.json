@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T23:12:02.626Z",
- "today": "2026-11-30",
+ "generatedAt": "2026-12-07T23:40:25.871Z",
+ "today": "2026-12-07",
  "horizonDays": 75,
  "flags": {
   "only": null,
@@ -11,27 +11,27 @@
   "banrep": {
    "name": "Banco de la República (Museo del Oro, Botero, MAMU, Biblioteca Luis Ángel Arango)",
    "status": "ok",
-   "raw": 60,
-   "valid": 60,
+   "raw": 50,
+   "valid": 50,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 1236,
+   "durationMs": 1114,
    "logs": 1,
-   "kept": 41,
-   "dropped": 19
+   "kept": 37,
+   "dropped": 13
   },
   "museonacional": {
    "name": "Museo Nacional de Colombia",
    "status": "ok",
-   "raw": 16,
-   "valid": 16,
+   "raw": 6,
+   "valid": 6,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 902,
+   "durationMs": 544,
    "logs": 2,
-   "kept": 16
+   "kept": 6
   },
   "mambo": {
    "name": "MAMBO — Museo de Arte Moderno de Bogotá",
@@ -41,7 +41,7 @@
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 19242,
+   "durationMs": 17472,
    "logs": 2,
    "kept": 4
   },
@@ -53,109 +53,109 @@
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 603,
+   "durationMs": 245,
    "logs": 1,
    "kept": 1
   },
   "teatrocolon": {
    "name": "Teatro Colón / Centro Nacional de las Artes Delia Zapata Olivella",
    "status": "ok",
-   "raw": 36,
-   "valid": 36,
+   "raw": 16,
+   "valid": 16,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 7009,
+   "durationMs": 8770,
    "logs": 1,
-   "kept": 36
+   "kept": 16
   },
   "teatromayor": {
    "name": "Teatro Mayor Julio Mario Santo Domingo",
    "status": "ok",
-   "raw": 19,
-   "valid": 19,
+   "raw": 20,
+   "valid": 20,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 13162,
+   "durationMs": 11394,
    "logs": 3,
    "kept": 17,
-   "dropped": 1
+   "dropped": 2
   },
   "idartes": {
    "name": "Idartes (Planetario, Teatro Jorge Eliécer Gaitán, Cinemateca, galerías)",
    "status": "ok",
-   "raw": 23,
-   "valid": 23,
+   "raw": 16,
+   "valid": 16,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 3867,
+   "durationMs": 2854,
    "logs": 0,
-   "kept": 21,
-   "dropped": 2
+   "kept": 15,
+   "dropped": 1
   },
   "biblored": {
    "name": "BibloRed — Bibliotecas Públicas de Bogotá",
    "status": "ok",
-   "raw": 206,
-   "valid": 206,
+   "raw": 122,
+   "valid": 122,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 39675,
+   "durationMs": 26620,
    "logs": 0,
-   "dropped": 64,
-   "kept": 142
+   "dropped": 44,
+   "kept": 78
   },
   "idrd": {
    "name": "IDRD — Persona Mayor",
    "status": "ok",
-   "raw": 14,
-   "valid": 14,
+   "raw": 16,
+   "valid": 16,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 669,
+   "durationMs": 267,
    "logs": 0,
-   "kept": 14
+   "kept": 16
   },
   "compensar": {
    "name": "Compensar",
    "status": "ok",
-   "raw": 89,
-   "valid": 89,
+   "raw": 100,
+   "valid": 100,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 5108,
+   "durationMs": 9249,
    "logs": 0,
-   "kept": 67,
+   "kept": 78,
    "dropped": 22
   },
   "colsubsidio": {
    "name": "Colsubsidio (Teatro Colsubsidio)",
    "status": "ok",
-   "raw": 2,
-   "valid": 2,
+   "raw": 1,
+   "valid": 1,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 1974,
+   "durationMs": 2279,
    "logs": 0,
-   "kept": 2
+   "kept": 1
   },
   "cafam": {
    "name": "Cafam (Teatro Cafam)",
    "status": "ok",
-   "raw": 9,
-   "valid": 9,
+   "raw": 7,
+   "valid": 7,
    "invalid": 0,
    "invalidSamples": [],
    "error": null,
-   "durationMs": 3685,
+   "durationMs": 938,
    "logs": 0,
-   "kept": 8
+   "kept": 6
   },
   "lugares": {
    "name": "config/places.yml",
@@ -167,82 +167,26 @@
  },
  "classifier": "keywords",
  "classification": {
-  "total": 477,
+  "total": 357,
   "cacheHits": 0,
   "ai": 0,
-  "keywords": 477,
+  "keywords": 357,
   "aiEnabled": false,
   "ollama": null
  },
  "totals": {
-  "scrapedValid": 479,
+  "scrapedValid": 359,
   "outOfHorizon": 0,
   "duplicates": 2,
-  "classified": 477,
-  "kept": 369,
-  "dropped": 108,
+  "classified": 357,
+  "kept": 275,
+  "dropped": 82,
   "carriedOver": 0,
   "recurring": 12,
-  "events": 381,
+  "events": 287,
   "places": 14
  },
  "dropped": [
-  {
-   "source": "banrep",
-   "title": "Club de conversación en idiomas",
-   "start": "2026-11-30T14:00",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Vacaciones Astronómicas",
-   "start": "2026-12-02T15:00",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Vacaciones Astronómicas",
-   "start": "2026-12-03T15:00",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "La Fitzcarralda",
-   "start": "2026-12-05T15:00",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Vacaciones Astronómicas",
-   "start": "2026-12-05T15:00",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Celebramos el tejido",
-   "start": "2026-12-05T11:30",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Cuaderno de bocetos: dibujar para mirar",
-   "start": "2026-12-05T11:00",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "banrep",
-   "title": "Una aventura en Sensorama",
-   "start": "2026-12-06T11:00",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
   {
    "source": "banrep",
    "title": "Bestiario amazónico",
@@ -275,6 +219,13 @@
    "source": "banrep",
    "title": "Música para rabiar. Karaoke de la Digna Rabia",
    "start": "2026-12-19T16:00",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "banrep",
+   "title": "¿Cómo agrandar el mundo sin romperlo?",
+   "start": "2027-01-17T11:00",
    "reason": "Dirigido a niños",
    "by": "keywords"
   },
@@ -321,6 +272,13 @@
    "by": "keywords"
   },
   {
+   "source": "banrep",
+   "title": "Explora nuevos mundos con tecnologías de realidad virtual",
+   "start": "2027-02-20T14:00",
+   "reason": "Solo virtual",
+   "by": "keywords"
+  },
+  {
    "source": "teatromayor",
    "title": "Obra ganadora de la Beca de Creación Multidisciplinar para la Primera Infancia 2026",
    "start": "2027-02-13T11:00",
@@ -328,10 +286,10 @@
    "by": "keywords"
   },
   {
-   "source": "idartes",
-   "title": "Temporada de podcast en vivo presenta: Sonido Libre Podcast",
-   "start": "2026-12-04T19:00",
-   "reason": "Solo virtual",
+   "source": "teatromayor",
+   "title": "Obra ganadora de la Beca de Creación Multidisciplinar para la Primera Infancia 2026",
+   "start": "2027-02-14T11:00",
+   "reason": "Dirigido a niños",
    "by": "keywords"
   },
   {
@@ -343,301 +301,91 @@
   },
   {
    "source": "biblored",
-   "title": "Laboratorio de cocina: buñuelos",
-   "start": "2026-12-01T14:30",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "Biblovacaciones: historias a contraluz: del taller al escenario",
-   "start": "2026-12-01T15:00",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "Pájaro de los mil cantos",
-   "start": "2026-12-02T10:00",
+   "title": "Cuentos al compás del cuerpo",
+   "start": "2026-12-08T10:00",
    "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "Biblovacaciones: laboratorio de títeres",
-   "start": "2026-12-02T11:00",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "BibloVacaciones: lenguaje de la salsa: palabras, ritmos y memoria",
-   "start": "2026-12-02T14:00",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "¿Y si intentamos dibujar manga? (Día del otaku) - BibloVacaciones",
-   "start": "2026-12-02T14:00",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "Biblovacaciones, llegó el movimiento a la calurosa Navidad",
-   "start": "2026-12-02T15:00",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "Biblovacaciones: cúcara mácara títere - I ¿Cómo vienen los títeres al mundo?",
-   "start": "2026-12-02T15:00",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "Biblovacaciones: En-barco Familiar, ¡al compás de tu bebé! (0 a 17 meses)",
-   "start": "2026-12-03",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "BibloVacaciones, laboratorio de sonidos en extinción",
-   "start": "2026-12-03",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "Biblovacaciones: En-barco Familiar, ¡al compás de tu bebé! (18 meses a 5 años)",
-   "start": "2026-12-03",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "Carnaval en escena: arrullos desde el canto de los pájaros (Leo con mi bebé 0 a 2 años de edad)",
-   "start": "2026-12-03T10:00",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "Pequeños exploradores del sonido",
-   "start": "2026-12-03T10:00",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "Carnaval en escena: arrullo desde el canto de los pájaros (bebés de 2 a niños y niñas de 5 años de edad)",
-   "start": "2026-12-03T11:30",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "Biblovacaciones: modernismo latinoamericano",
-   "start": "2026-12-03T14:00",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "Sinfonías del mañana: viajeros del ritmo y el tiempo - BibloVacaciones",
-   "start": "2026-12-04",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "Cuerpos en movimiento (Bebés de 18 meses a 5 años)",
-   "start": "2026-12-04",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "Biblovacaciones Microcosmos",
-   "start": "2026-12-04",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "Mi cuerpo siente: Yoga con niños y niñas",
-   "start": "2026-12-04",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "Bebés exploradores: los sonidos que nos llevan a otros momentos",
-   "start": "2026-12-05",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "Biblovacaciones: pequeños personajes, grandes historias",
-   "start": "2026-12-05",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "\"cronofotografías y distopias\" - Biblovacaciones",
-   "start": "2026-12-05",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "BibloVacaciones: el microcosmos",
-   "start": "2026-12-05",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "BibloVacaciones: collage en movimiento",
-   "start": "2026-12-05",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "Laboratorio de artes vivas con primera infancia: ¡Sonidos que nos conectan!",
-   "start": "2026-12-05",
-   "reason": "Dirigido a niños",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "BibloVacaciones: cúcara mácara títere - I ¿Cómo vienen los títeres al mundo?",
-   "start": "2026-12-05",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "Biblovacaciones: rumbo al futuro",
-   "start": "2026-12-05",
-   "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
   {
    "source": "biblored",
    "title": "Biblovacaciones - Tarde de juegos literarios",
-   "start": "2026-12-08",
+   "start": "2026-12-08T15:00",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones: ¡Dale forma a tus ideas con la creación de fanzine!",
+   "start": "2026-12-09T10:00",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Cuentos al compás del cuerpo",
+   "start": "2026-12-09T10:00",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "¡Biblovacaciones, vamos a cazar un libro!",
+   "start": "2026-12-09T11:00",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
   {
    "source": "biblored",
    "title": "Biblovacaciones: Concierto navideño",
-   "start": "2026-12-09",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "BibloVacaciones: La salsa en Bogotá",
-   "start": "2026-12-09",
+   "start": "2026-12-09T12:00",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
   {
    "source": "biblored",
    "title": "Microcosmos, pequeños habitantes de grandes mundos - BibloVacaciones",
-   "start": "2026-12-09",
+   "start": "2026-12-09T14:00",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
   {
    "source": "biblored",
-   "title": "BibloVacaciones: ¡Dale forma a tus ideas con la creación de fanzine!",
-   "start": "2026-12-09",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "¡Biblovacaciones, vamos a cazar un libro!",
-   "start": "2026-12-09",
+   "title": "BibloVacaciones: La salsa en Bogotá",
+   "start": "2026-12-09T14:00",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
   {
    "source": "biblored",
    "title": "BibloVacaciones - ¡A fuego lento: historias que se cocinan en colectivo!",
-   "start": "2026-12-09",
+   "start": "2026-12-09T14:00",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
   {
    "source": "biblored",
    "title": "BibloVacaciones - Tarde de juegos literarios",
-   "start": "2026-12-09",
-   "reason": "Tema fuera de sus intereses",
+   "start": "2026-12-09T15:00",
+   "reason": "Dirigido a niños",
    "by": "keywords"
   },
   {
    "source": "biblored",
    "title": "BibloVacaciones: cúcara mácara títeres: II - Títeres en escena",
-   "start": "2026-12-09",
-   "reason": "Tema fuera de sus intereses",
+   "start": "2026-12-09T15:00",
+   "reason": "Dirigido a niños",
    "by": "keywords"
   },
   {
    "source": "biblored",
    "title": "¿El tiempo siempre avanza en línea recta?",
-   "start": "2026-12-09",
+   "start": "2026-12-09T16:00",
    "reason": "Solo virtual",
    "by": "keywords"
   },
   {
    "source": "biblored",
-   "title": "BibloVacaciones: cuentos de navidad",
-   "start": "2026-12-10",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "BibloVacaciones - Pequeños mundos vivos: Fabricación de un zoótropo",
-   "start": "2026-12-10",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "BibloVacaciones - Cuentos al compás del cuerpo",
-   "start": "2026-12-10",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "Biblovacaciones El pequeño escenario",
-   "start": "2026-12-10",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "La Vuelta en las BibloVacaciones, hoy libros cartoneros",
-   "start": "2026-12-10",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "biblored",
-   "title": "BibloVacaciones: ¡Un libro que cobra vida! Creación de libros pop-up",
+   "title": "Biblovacaciones: laboratorio de títeres",
    "start": "2026-12-10",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
@@ -661,6 +409,62 @@
    "title": "BibloVacaciones: rumbo al futuro",
    "start": "2026-12-10",
    "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Carnaval en escena: colibrí arcoíris (leo con mi bebé 0 a 2 años de edad)",
+   "start": "2026-12-10T10:00",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones - Cuentos al compás del cuerpo",
+   "start": "2026-12-10T10:00",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Biblovacaciones El pequeño escenario",
+   "start": "2026-12-10T11:00",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "La Vuelta en las BibloVacaciones, hoy libros cartoneros",
+   "start": "2026-12-10T11:00",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Carnaval en escena: El colibrí arcoíris leo con mi bebé. (2 a 5 años de edad)",
+   "start": "2026-12-10T11:30",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones: cuentos de navidad",
+   "start": "2026-12-10T14:00",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones: ¡Un libro que cobra vida! Creación de libros pop-up",
+   "start": "2026-12-10T14:00",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "Un asiento para todos: el viaje de Rosa y nuestras voces",
+   "start": "2026-12-10T14:00",
+   "reason": "Dirigido a niños",
    "by": "keywords"
   },
   {
@@ -714,7 +518,7 @@
   },
   {
    "source": "biblored",
-   "title": "BibloVacaciones: Pequeños viajeros del mañana",
+   "title": "Cocina creativa",
    "start": "2026-12-11",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
@@ -731,6 +535,13 @@
    "title": "Mi cuerpo siente: Yoga con niños y niñas",
    "start": "2026-12-11",
    "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
+   "source": "biblored",
+   "title": "BibloVacaciones: Pequeños viajeros del mañana",
+   "start": "2026-12-11",
+   "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
   {
@@ -790,6 +601,13 @@
    "by": "keywords"
   },
   {
+   "source": "biblored",
+   "title": "Bebés exploradores: una cápsula del tiempo llena de descubrimientos",
+   "start": "2026-12-19",
+   "reason": "Dirigido a niños",
+   "by": "keywords"
+  },
+  {
    "source": "compensar",
    "title": "Curso de lencería country (Compensar Fundación Niño Jesús)",
    "start": "2027-01-09",
@@ -805,8 +623,22 @@
   },
   {
    "source": "compensar",
+   "title": "Curso de cocina repostería (Compensar CEF)",
+   "start": "2027-01-09",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "compensar",
    "title": "Curso técnicas de sanación en el agua (Compensar Carrera 60)",
    "start": "2027-01-09",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
+  },
+  {
+   "source": "compensar",
+   "title": "Curso de cocina repostería (Compensar Carrera 60)",
+   "start": "2027-01-10",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
   },
@@ -847,14 +679,14 @@
   },
   {
    "source": "compensar",
-   "title": "Curso de tejido en dos agujas (Compensar Suba Sede Integral)",
+   "title": "Curso de natación acuactividad (Compensar CUR - Centro Urbano de Recreación)",
    "start": "2027-01-12",
-   "reason": "Tema fuera de sus intereses",
+   "reason": "Actividad deportiva",
    "by": "keywords"
   },
   {
    "source": "compensar",
-   "title": "Curso de Word (Compensar Suba Sede Integral)",
+   "title": "Curso de tejido en dos agujas (Compensar Suba Sede Integral)",
    "start": "2027-01-12",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
@@ -876,20 +708,6 @@
   {
    "source": "compensar",
    "title": "Curso de tejido en dos agujas (Compensar Calle 94)",
-   "start": "2027-01-13",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "compensar",
-   "title": "Curso de Word (Compensar Calle 94)",
-   "start": "2027-01-13",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "compensar",
-   "title": "Curso de cocina repostería (Compensar CEF)",
    "start": "2027-01-13",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
@@ -924,13 +742,6 @@
   },
   {
    "source": "compensar",
-   "title": "Curso de cocina repostería (Compensar Carrera 60)",
-   "start": "2027-01-14",
-   "reason": "Tema fuera de sus intereses",
-   "by": "keywords"
-  },
-  {
-   "source": "compensar",
    "title": "Curso de tejido en crochet (Compensar Fundación Niño Jesús)",
    "start": "2027-01-14",
    "reason": "Tema fuera de sus intereses",
@@ -942,7 +753,14 @@
    "start": "2027-01-15",
    "reason": "Tema fuera de sus intereses",
    "by": "keywords"
+  },
+  {
+   "source": "compensar",
+   "title": "Curso técnicas de sanación en el agua (Compensar CUR - Centro Urbano de Recreación)",
+   "start": "2027-01-15",
+   "reason": "Tema fuera de sus intereses",
+   "by": "keywords"
   }
  ],
- "durationMs": 52044
+ "durationMs": 39209
 }
